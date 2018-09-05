@@ -1,14 +1,12 @@
-![Dublin Core metadata](images/specific_metadata_dc.png)
+
 
 Dublin Core have just one checkbox (for Site level or Home page activation) but Educational have two checkboxes. One for Site level and the second one for Post level
-
-# Dublin Core
 
 Is a small set of vocabulary terms that can be used to describe web resources on the homepage by going to its tab checking the checkbox and clicking Save Changes. As before, all metadata related to our homepage can be edited under the Tools tab by selecting Site Metadata (or Book info for PressBooks users).
 The original set of 15 classic metadata terms, known as the [Dublin Core Metadata Element Set](http://dublincore.org/documents/dces/).
 
 | From | Property | Type | Description | Vocabulary | Settings place |
-| ---- | -------- |----- | ----------- | ----------   --------------
+| ---- | -------- |----- | ----------- | ---------- |  ------------- |
 | -- | [contributor](http://purl.org/dc/elements/1.1/contributor) | []() | An entity responsible for making contributions to the resource. | NA | NA
 | -- | [coverage](http://purl.org/dc/elements/1.1/coverage) | []() | The spatial or temporal topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant. | [TGN](http://www.getty.edu/research/tools/vocabularies/tgn/) | NA
 | -- | [creator](http://purl.org/dc/elements/1.1/creator) | []() | An entity primarily responsible for making the resource. | NA | NA
@@ -35,7 +33,7 @@ The Dublin Core Metadata Initiative (DCMI) Metadata Terms is the current set of 
 
 
 | From | Property | Type | Description | Vocabulary | Settings place |
-| ---- | -------- |----- | ----------- | ----------   --------------
+| ---- | -------- |----- | ----------- | ---------- | -------------- |
 | -- | [abstract](http://purl.org/dc/terms/abstract) | []() | A summary of the resource. | NA | NA
 | -- | [accessRights](http://purl.org/dc/terms/accessRights) | []() | Information about who can access the resource or an indication of its security status. | NA | NA
 | -- | [accrualMethod](http://purl.org/dc/terms/accrualMethod) | []() | The method by which items are added to a collection. | NA | NA
