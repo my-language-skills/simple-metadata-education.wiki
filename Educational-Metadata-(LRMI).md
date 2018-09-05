@@ -1,5 +1,3 @@
-# Educational Metadata (LRMI)
-
 The [LRMI specification](http://lrmi.dublincore.org/specifications/lrmi_1/) is a collection of classes and properties for markup and description of educational resources. The specification builds on the extensive vocabulary provided by Schema.org and other standards. [LRMI terms](http://lrmi.dublincore.org/specifications/lrmi_terms/) not included in schema.org may nevertheless be used to augment and enrich Schema.org markup.
 
 Index of Terms in the /lrmi-terms/ Namespace
@@ -36,23 +34,3 @@ The related properties from the [Educational Audience](http://schema.org/Educati
 
 
 WP-Core
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-![lrmi vocabuary](images/vocabularies_lrmi_1.png)
-![lrmi vocabuary](images/vocabularies_lrmi_2.png)
-
----
-
-[Readme](/Readme.md)
