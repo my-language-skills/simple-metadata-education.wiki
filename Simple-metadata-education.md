@@ -1,5 +1,3 @@
-## About Simple metadata education
-
 This is a plugin extend Simple metadata plugin functionality with a detailed description of the schema metadata with educational vocabularies:
  * Educational metadata (LRMI) trough schema
  * Dublin Core
