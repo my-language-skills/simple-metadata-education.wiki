@@ -6,129 +6,129 @@ educationalUse
 ## General
 This category groups the general information that describes this learning object as a whole.
 
-| Field             | LOM              | LRMI    | Schema   | DC
-| ----------------- | ---------------- | ------- | -------- | --
-| Identifier        | --               | NA      | NA       | NA
-|  └Catalog         | catalog          | NA      | NA       | NA
-|  └Entry           | entry            | NA      | NA       | DC.identifier
-| Title             | title            | NA      | title    | DC.title
-| Language          | language         | NA      | language | DC.language
-| Description       | description      | NA      | NA       | DC.description
-| Keyword           | keyword          | NA      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
-| Coverage          | coverage         | NA      | NA       | DC.coverage
-| Structure         | structure        | NA      | NA       | NA
-| Aggregation Level | aggregationLevel | NA      | NA       | NA
+| Cod | Field             | LOM              | LRMI    | Schema   | DC
+| --- | ----------------- | ---------------- | ------- | -------- | --
+| G01 | Identifier        | --               | NA      | NA       | NA
+| G02 |  └Catalog         | catalog          | NA      | NA       | NA
+| G03 |  └Entry           | entry            | NA      | NA       | DC.identifier
+| G04 | Title             | title            | NA      | title    | DC.title
+| G05 | Language          | language         | NA      | language | DC.language
+| G06 | Description       | description      | NA      | NA       | DC.description
+| G07 | Keyword           | keyword          | NA      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
+| G08 | Coverage          | coverage         | NA      | NA       | DC.coverage
+| G09 | Structure         | structure        | NA      | NA       | NA
+| G10 | Aggregation Level | aggregationLevel | NA      | NA       | NA
 
 ## Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| Field       | LOM     | LRMI    | Schema.org | DC
-| ----------- | ------- | ------- | ---------- | --
-| Version     | version | NA      | NA         | NA
-| Status      | status  | NA      | NA         | NA
-| Contribute  | --      | NA      | NA         | NA
-|  └Role      | role    | NA      | NA         | NA
-|  └Entity    | entity  | NA      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
-|  └Date      | date    | NA      | created??  | DC.date??
+| Cod | Field       | LOM     | LRMI    | Schema.org | DC
+| --- | ----------- | ------- | ------- | ---------- | --
+| G01 | Version     | version | NA      | NA         | NA
+| G02 | Status      | status  | NA      | NA         | NA
+| G03 | Contribute  | --      | NA      | NA         | NA
+| G04 |  └Role      | role    | NA      | NA         | NA
+| G05 |  └Entity    | entity  | NA      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
+| G06 |  └Date      | date    | NA      | created??  | DC.date??
 
 ## Meta-Metadata
 This category describes this metadata record itself.
 This category describes how the metadata instance can be identified, who created this metadata instance, how, when, and with what references.
 
-| Field           | LOM            | LRMI | Schema.org | DC
-| --------------- | -------------- | ---- | ---------- | --
-| Identifier      | --             | NA   | NA         | NA
-|  └Catalog       | catalog        | NA   | NA         | NA
-|  └Entry         | entry          | NA   | NA         | NA
-| Contribute      | --             | NA   | NA         | NA
-|  └Role          | role           | NA   | NA         | NA
-|  └entity        | entity         | NA   | NA         | NA
-|  └Date          | date           | NA   | NA         | NA
-| Metadata Schema | metadataSchema | NA   | NA         | NA
-| Language        | language       | NA   | NA         | NA
+| Cod | Field           | LOM            | LRMI | Schema.org | DC
+| --- | --------------- | -------------- | ---- | ---------- | --
+| G01 | Identifier      | --             | NA   | NA         | NA
+| G02 |  └Catalog       | catalog        | NA   | NA         | NA
+| G03 |  └Entry         | entry          | NA   | NA         | NA
+| G04 | Contribute      | --             | NA   | NA         | NA
+| G05 |  └Role          | role           | NA   | NA         | NA
+| G06 |  └entity        | entity         | NA   | NA         | NA
+| G07 |  └Date          | date           | NA   | NA         | NA
+| G08 | Metadata Schema | metadataSchema | NA   | NA         | NA
+| G09 | Language        | language       | NA   | NA         | NA
 
 ## Technical
 This category describes the technical requirements and characteristics of this learning object.
 
-| Field                       | LOM                       | LRMI | Schema.org | DC
-| --------------------------- | ------------------------- | ---- | ---------- | --
-| Format                      | format                    | NA   | NA         | DC.format
-| Size                        | size                      | NA   | NA         | NA
-| Location                    | location                  | NA   | NA         | NA
-| Requirement                 | --                        | NA   | NA         | NA
-|  └OrComposite               | --                        | NA   | NA         | NA
-|    └Type                    | type                      | NA   | NA         | NA
-|    └Name                    | name                      | NA   | NA         | NA
-|    └Minimum Version         | minimumVersion            | NA   | NA         | NA
-|    └Maximum Version         | maximumVersion            | NA   | NA         | NA
-| Installation Remarks        | installationRemarks       | NA   | NA         | NA
-| Other Platform Requirements | otherPlatformRequirements | NA   | NA         | NA
-| Duration                    | duration                  | NA   | NA         | NA
+| Cod | Field                       | LOM                       | LRMI | Schema.org | DC
+| --- | --------------------------- | ------------------------- | ---- | ---------- | --
+| G01 | Format                      | format                    | NA   | NA         | DC.format
+| G02 | Size                        | size                      | NA   | NA         | NA
+| G03 | Location                    | location                  | NA   | NA         | NA
+| G04 | Requirement                 | --                        | NA   | NA         | NA
+| G05 |  └OrComposite               | --                        | NA   | NA         | NA
+| G06 |    └Type                    | type                      | NA   | NA         | NA
+| G07 |    └Name                    | name                      | NA   | NA         | NA
+| G08 |    └Minimum Version         | minimumVersion            | NA   | NA         | NA
+| G09 |    └Maximum Version         | maximumVersion            | NA   | NA         | NA
+| G10 | Installation Remarks        | installationRemarks       | NA   | NA         | NA
+| G11 | Other Platform Requirements | otherPlatformRequirements | NA   | NA         | NA
+| G12 | Duration                    | duration                  | NA   | NA         | NA
 
 ## Educational
 
-| Field                  | LOM                  | LRMI                 | Schema.org | DC
-| ---------------------- | -------------------- | -------------------- | ---------- | --
-| Interactivity Type     | interactivityType    | interactivityType    | NA         | NA
-| Learning Resource Type | learningResourceType | learningResourceType | NA         | DC.type
-| Interactivity Level    | interactivityLevel   | NA                   | NA         | NA
-| Semantic Density       | semanticDensity      | NA                   | NA         | NA
-| Intended End User Role | intendedEndUserRole  | NA-OLD               | NA         | NA
-| Context                | context              | NA                   | NA         | NA
-| Typical Age Range      | typicalAgeRange      | typicalAgeRange      | NA         | NA
-| Difficulty             | difficulty           | NA                   | NA         | NA
-| Typical Learning Time  | typicalLearningTime  | timeRequired         | NA         | NA
-| Description            | description          | NA                   | NA         | NA
-| Language               | language             | NA                   | NA         | NA
-| Cognitive Process      | cognitiveProcess (ES)| NA                   | NA         | NA
+| Cod | Field                  | LOM                  | LRMI                 | Schema.org | DC
+| --- | ---------------------- | -------------------- | -------------------- | ---------- | --
+| G01 | Interactivity Type     | interactivityType    | interactivityType    | NA         | NA
+| G02 | Learning Resource Type | learningResourceType | learningResourceType | NA         | DC.type
+| G03 | Interactivity Level    | interactivityLevel   | NA                   | NA         | NA
+| G04 | Semantic Density       | semanticDensity      | NA                   | NA         | NA
+| G05 | Intended End User Role | intendedEndUserRole  | NA-OLD               | NA         | NA
+| G06 | Context                | context              | NA                   | NA         | NA
+| G07 | Typical Age Range      | typicalAgeRange      | typicalAgeRange      | NA         | NA
+| G08 | Difficulty             | difficulty           | NA                   | NA         | NA
+| G09 | Typical Learning Time  | typicalLearningTime  | timeRequired         | NA         | NA
+| G10 | Description            | description          | NA                   | NA         | NA
+| G11 | Language               | language             | NA                   | NA         | NA
+| G12 | Cognitive Process      | cognitiveProcess (ES)| NA                   | NA         | NA
 
 ## Rights
 This category describes the intellectual property rights and conditions of use for this learning object.
 
-| Field                            | LOM                           | LRMI         | Schema.org | DC
-| -------------------------------- | ----------------------------- | ------------ | ---------- | --
-| Cost                             | cost                          | NA           | NA         | NA
-| Copyright and Other Restrictions | copyrightAndOtherRestrictions | useRightsUrl | NA         | NA
-| Description                      | description                   | NA           | NA         | DC.rights
-| Access                           | access (ES)                   | NA           | NA         | NA
-|  └Access Type                    | accessType (ES)               | NA           | NA         | NA
-|  └Description                    | description (ES)              | NA           | NA         | NA
+| Cod | Field                            | LOM                           | LRMI         | Schema.org | DC
+| --- | -------------------------------- | ----------------------------- | ------------ | ---------- | --
+| G01 | Cost                             | cost                          | NA           | NA         | NA
+| G02 | Copyright and Other Restrictions | copyrightAndOtherRestrictions | NA           | NA         | NA
+| G03 | Description                      | description                   | useRightsUrl | NA         | DC.rights
+| G04 | Access                           | access (ES)                   | NA           | NA         | NA
+| G05 |  └Access Type                    | accessType (ES)               | NA           | NA         | NA
+| G06 |  └Description                    | description (ES)              | NA           | NA         | NA
 
 ## Relation
 This category defines the relationship between this learning object and other learning objects, if any.
 
-| Field         | LOM         | LRMI         | Schema.org | DC
-| ------------- | ----------- | ------------ | ---------- | --
-| Kind          | kind        | NA           | NA         | DC.*relation*
-| Resource      | NA          | isBasedOnUrl | NA         | DC.source (Kind is is based on)
-|  └Identifier  | --          | NA           | NA         | NA
-|    └Catalog   | catalog     | NA           | NA         | NA
-|    └Entry     | entry       | NA           | NA         | NA
-|  └Description | description | NA           | NA         | NA
+| Cod | Field         | LOM         | LRMI         | Schema.org | DC
+| --- | ------------- | ----------- | ------------ | ---------- | --
+| G01 | Kind          | kind        | NA           | NA         | DC.*relation*
+| G02 | Resource      | NA          | isBasedOnUrl | NA         | DC.source (Kind is is based on)
+| G03 |  └Identifier  | --          | NA           | NA         | NA
+| G04 |    └Catalog   | catalog     | NA           | NA         | NA
+| G05 |    └Entry     | entry       | NA           | NA         | NA
+| G06 |  └Description | description | NA           | NA         | NA
 
 ## Annotation
 This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.
 
-| Field       | LOM         | LRMI | Schema.org | DC
-| ----------- | ----------- | ---- | ---------- | --
-| Entity      | entity      | NA   | NA         | NA
-| Date        | date        | NA   | NA         | NA
-| Description | description | NA   | NA         | NA
+| Cod | Field       | LOM         | LRMI | Schema.org | DC
+| --- | ----------- | ----------- | ---- | ---------- | --
+| G01 | Entity      | entity      | NA   | NA         | NA
+| G02 | Date        | date        | NA   | NA         | NA
+| G03 | Description | description | NA   | NA         | NA
 
 
 ## Classification
 This category describes where this learning object falls within a particular classification system.
 
-| Field       | LOM         | LRMI | Schema.org | DC
-| ----------- | ----------- | ---- | ---------- | --
-| Purpose     | purpose     | NA   | NA         | NA
-| Taxon Path  | --          | NA   | NA         | NA
-|  └Source    | source      | NA   | NA         | NA
-|  └Taxon     | --          | NA   | NA         | NA
-|    └Id      | id          | NA   | NA         | NA
-|    └Entry   | entry       | NA   | NA         | NA
-| Description | description | NA   | NA         | NA
-| Keyword     | keyword     | NA   | NA         | NA
+| Cod | Field       | LOM         | LRMI | Schema.org | DC
+| --- | ----------- | ----------- | ---- | ---------- | --
+| G01 | Purpose     | purpose     | NA   | NA         | NA
+| G02 | Taxon Path  | --          | NA   | NA         | NA
+| G03 |  └Source    | source      | NA   | NA         | NA
+| G04 |  └Taxon     | --          | NA   | NA         | NA
+| G05 |    └Id      | id          | NA   | NA         | NA
+| G06 |    └Entry   | entry       | NA   | NA         | NA
+| G07 | Description | description | NA   | NA         | NA
+| G08 | Keyword     | keyword     | NA   | NA         | NA
 
 
 == lrmi ==
