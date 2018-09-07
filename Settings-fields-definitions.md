@@ -2,7 +2,7 @@
 ## General
 This category groups the general information that describes this learning object as a whole.
 
-| ------- | Field             | Definitions | Values
+| Source  | Field             | Definitions | Values
 | ------- | ----------------- | ----------- | ------
 | ------- | Identifier        | Provide a name for the identification scheme and a unique value to identify the learning resource. | --
 | ------- |  └Catalog         | Use the common abbreviation or the standard name for the identification scheme that is used to reference the learning resource. | URI, ISBN, ISSN.
@@ -18,7 +18,7 @@ This category groups the general information that describes this learning object
 ## Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| ------- | Field       | Definitions | --
+| Source  | Field       | Definitions | --
 | ------- | ----------- | ----------- | --
 | ------- | Version     | Version.    | --
 | ------- | Status      | The completion status or condition of this learning object. | draft, final, revised, unavailable
@@ -31,7 +31,7 @@ This category describes the history and current state of this learning object an
 This category describes this metadata record itself.
 This category describes how the metadata instance can be identified, who created this metadata instance, how, when, and with what references.
 
-| ------- | Field           | Definitions | --
+| Source  | Field           | Definitions | --
 | ------- | --------------- | ----------- | --
 | ------- | Identifier      | A globally unique label that identifies this metadata record. | --
 | ------- |  └Catalog       | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme. | --
@@ -46,7 +46,7 @@ This category describes how the metadata instance can be identified, who created
 ## Technical
 This category describes the technical requirements and characteristics of this learning object.
 
-| ------- | Field               | Definitions | --
+| Source  | Field               | Definitions | --
 | ------- | ------------------- | ----------- | --
 | ------- | Format              | Technical datatype(s) of (all the components of) this learning object. | application, audio, font, example, image, message, model, multipart, text, video
 | ------- | Size                | The size of the digital learning object in bytes (octets). | *Automatic values*
@@ -63,8 +63,8 @@ This category describes the technical requirements and characteristics of this l
 
 ## Educational
 
-| ------- | Field                  | Definitions
-| ------- | ---------------------- | -----------
+| Source  | Field                  | Definitions | --
+| ------- | ---------------------- | ----------- | --
 | ------- | Interactivity Type     | Predominant mode of learning supported by this learning object. | active, expositive, mixed
 | ------- | Learning Resource Type | Specific kind of learning object. The most dominant kind shall be first. | exercise, diagram, figure, index, slide, problem statement, lecture, narrative text, table, graph, experiment, simulation, questionnaire, exam, self assessment (Spanish version have much more options)
 | ------- | Interactivity Level    | The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to which the learner can influence the aspect or behavior of the learning object. | very low, low, medium, high, very high
@@ -81,7 +81,7 @@ This category describes the technical requirements and characteristics of this l
 ## Rights
 This category describes the intellectual property rights and conditions of use for this learning object.
 
-| ------- | Field                            | Definitions | --
+| Source  | Field                            | Definitions | --
 | ------- | -------------------------------- | ----------- | --
 | ------- | Cost                             | Whether use of this learning object requires payment. | Yes, No
 | ------- | Copyright and Other Restrictions | Whether copyright or other restrictions apply to the use of this learning object. | Yes, No (automatic)
@@ -93,7 +93,7 @@ This category describes the intellectual property rights and conditions of use f
 ## Relation
 This category defines the relationship between this learning object and other learning objects, if any.
 
-| ------- | Field         | Definitions | --
+| Source  | Field         | Definitions | --
 | ------- | ------------- | ----------- | --
 | ------- | Kind          | Nature of the relationship between this learning object and the target learning object, identified by Relation.Resource. | ispartof, haspart, isversionof, hasversion, isformatof, hasformat, references, isreferencedby, isbasedon, isbasisfor, requires, isrequiredby
 | ------- | Resource      | Provide a name for the identification scheme and a unique value to identify the related resource. | --
@@ -105,7 +105,7 @@ This category defines the relationship between this learning object and other le
 ## Annotation
 This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.
 
-| ------- | Field       | Definitions | --
+| Source  | Field       | Definitions | --
 | ------- | ----------- | ----------- | --
 | ------- | Entity      | Entity (i.e., people, organizations) that created this annotation. | --
 | ------- | Date        | Date this annotation was created. | --
@@ -114,7 +114,7 @@ This category provides comments on the educational use of this learning object, 
 ## Classification
 This category describes where this learning object falls within a particular classification system.
 
-| ------- | Field       | Definitions | --
+| Source  | Field       | Definitions | --
 | ------- | ----------- | ----------- | --
 | ------- | Purpose     | The purpose of classifying this learning object. | discipline, idea, prerequisite, educational objective, accessibility restrictions, educational level, skill level, security level, competency
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --

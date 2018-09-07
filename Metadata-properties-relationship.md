@@ -1,8 +1,3 @@
-
-educationalAlignment
-
-educationalUse
-
 ## General
 This category groups the general information that describes this learning object as a whole.
 
@@ -73,8 +68,8 @@ This category describes the technical requirements and characteristics of this l
 | G02 | Learning Resource Type | learningResourceType | learningResourceType | NA         | DC.type
 | G03 | Interactivity Level    | interactivityLevel   | NA                   | NA         | NA
 | G04 | Semantic Density       | semanticDensity      | NA                   | NA         | NA
-| G05 | Intended End User Role | intendedEndUserRole  | NA-OLD               | NA         | NA
-| G06 | Context                | context              | NA                   | NA         | NA
+| G05 | Intended End User Role | intendedEndUserRole  | EducationalAudience  | NA         | NA
+| G06 | Context                | context              | educationalUse       | NA         | NA
 | G07 | Typical Age Range      | typicalAgeRange      | typicalAgeRange      | NA         | NA
 | G08 | Difficulty             | difficulty           | NA                   | NA         | NA
 | G09 | Typical Learning Time  | typicalLearningTime  | timeRequired         | NA         | NA
@@ -119,16 +114,16 @@ This category provides comments on the educational use of this learning object, 
 ## Classification
 This category describes where this learning object falls within a particular classification system.
 
-| Cod | Field       | LOM         | LRMI | Schema.org | DC
-| --- | ----------- | ----------- | ---- | ---------- | --
-| G01 | Purpose     | purpose     | NA   | NA         | NA
-| G02 | Taxon Path  | --          | NA   | NA         | NA
-| G03 |  └Source    | source      | NA   | NA         | NA
-| G04 |  └Taxon     | --          | NA   | NA         | NA
-| G05 |    └Id      | id          | NA   | NA         | NA
-| G06 |    └Entry   | entry       | NA   | NA         | NA
-| G07 | Description | description | NA   | NA         | NA
-| G08 | Keyword     | keyword     | NA   | NA         | NA
+| Cod | Field       | LOM         | LRMI                   | Schema.org | DC
+| --- | ----------- | ----------- | ---------------------- | ---------- | --
+| G01 | Purpose     | purpose     | NA                     | NA         | NA
+| G02 | Taxon Path  | --          | educationalAlignment   | NA         | NA
+| G03 |  └Source    | source      | NA                     | NA         | NA
+| G04 |  └Taxon     | --          | NA                     | NA         | NA
+| G05 |    └Id      | id          | NA                     | NA         | NA
+| G06 |    └Entry   | entry       | NA                     | NA         | NA
+| G07 | Description | description | NA                     | NA         | NA
+| G08 | Keyword     | keyword     | NA                     | NA         | NA
 
 
 == lrmi ==

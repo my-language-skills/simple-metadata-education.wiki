@@ -4,7 +4,7 @@ Index of Terms in the /lrmi-terms/ Namespace
 
 The related properties from the [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") type that matters to the project are:
 
-| Field | Property | Type | Description | Settings place |
+| Codes | Property | Type | Description | Settings place |
 | ---- | -------- |----- | ----------- | -------------- |
 | -- | [educationalAlignment](http://schema.org/educationalAlignment) | [Text](https://schema.org/AlignmentObject) | An alignment to an established educational framework. | NA
 | -- | [educationalUse](http://schema.org/educationalUse) | [Text](https://schema.org/Text) | 	The purpose of a work in the context of education. | NA
@@ -17,7 +17,7 @@ The related properties from the [Creative Work](https://schema.org/CreativeWork 
 
 The related properties from the [Alignment Object](https://schema.org/AlignmentObject "https://schema.org/AlignmentObject") type that matters to the project are:
 
-| Field | Property | Type | Description | Settings place |
+| Codes | Property | Type | Description | Settings place |
 | ---- | -------- |----- | ----------- | -------------- |
 | -- | [alignmentType](http://schema.org/alignmentType) | [Text](https://schema.org/Text) | 	A category of alignment between the learning resource and the framework node. | NA
 | -- | [educationalFramework](http://schema.org/educationalFramework) | [Text](https://schema.org/Text) | 	The framework to which the resource being described is aligned. | NA
@@ -28,7 +28,7 @@ The related properties from the [Alignment Object](https://schema.org/AlignmentO
 
 The related properties from the [Educational Audience](http://schema.org/EducationalAudience "http://schema.org/EducationalAudience") type that matters to the project are:
 
-| Field | Property | Type | Description | Settings place |
+| Codes | Property | Type | Description | Settings place |
 | ---- | -------- |----- | ----------- | -------------- |
 | -- | [educationalRole](http://schema.org/educationalRole) | [Text](https://schema.org/Text) | 	The role that describes the target audience of the content. | NA
 
