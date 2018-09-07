@@ -124,7 +124,6 @@ Use for any audio or sound recording.
  * Medium: Online multiplechoice exercise providing feedback.
  * High: Dissection simulation with pre- and post-tests.
  * Very High: Immersive simulation for completing prescribed series of steps.
-
 * for Interactivity Type: Active:
  * Very Low: Essay formatted for printing.
  * Low: Video clip with play, pause, and replay controls.
