@@ -5,7 +5,7 @@ Dublin Core have just one checkbox (for Site level or Home page activation) but 
 Is a small set of vocabulary terms that can be used to describe web resources on the homepage by going to its tab checking the checkbox and clicking Save Changes. As before, all metadata related to our homepage can be edited under the Tools tab by selecting Site Metadata (or Book info for PressBooks users).
 The original set of 15 classic metadata terms, known as the [Dublin Core Metadata Element Set](http://dublincore.org/documents/dces/).
 
-| From | Property | Type | Description | Vocabulary | Settings place |
+| Field | Property | Type | Description | Vocabulary | Settings place |
 | ---- | -------- |----- | ----------- | ---------- |  ------------- |
 | -- | [contributor](http://purl.org/dc/elements/1.1/contributor) | []() | An entity responsible for making contributions to the resource. | NA | NA
 | -- | [coverage](http://purl.org/dc/elements/1.1/coverage) | []() | The spatial or temporal topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant. | [TGN](http://www.getty.edu/research/tools/vocabularies/tgn/) | NA
@@ -32,7 +32,7 @@ WP-Core
 The Dublin Core Metadata Initiative (DCMI) Metadata Terms is the current set of the Dublin Core vocabulary.[13] This set includes the fifteen terms of the Dublin Core Metadata Element Set (in italic), as well as the qualified terms. Each term has a unique URI in the namespace http://purl.org/dc/terms, and all are defined as RDF properties.
 
 
-| From | Property | Type | Description | Vocabulary | Settings place |
+| Field | Property | Type | Description | Vocabulary | Settings place |
 | ---- | -------- |----- | ----------- | ---------- | -------------- |
 | -- | [abstract](http://purl.org/dc/terms/abstract) | []() | A summary of the resource. | NA | NA
 | -- | [accessRights](http://purl.org/dc/terms/accessRights) | []() | Information about who can access the resource or an indication of its security status. | NA | NA

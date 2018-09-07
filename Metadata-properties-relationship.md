@@ -8,9 +8,9 @@ This category groups the general information that describes this learning object
 
 | Field             | LOM              | LRMI    | Schema   | DC
 | ----------------- | ---------------- | ------- | -------- | --
-| Identifier        | --               | NA      | NA       | DC.identifier
+| Identifier        | --               | NA      | NA       | NA
 |  └Catalog         | catalog          | NA      | NA       | NA
-|  └Entry           | entry            | NA      | NA       | NA
+|  └Entry           | entry            | NA      | NA       | DC.identifier
 | Title             | title            | NA      | title    | DC.title
 | Language          | language         | NA      | language | DC.language
 | Description       | description      | NA      | NA       | DC.description
@@ -57,7 +57,7 @@ This category describes the technical requirements and characteristics of this l
 | Location                    | location                  | NA   | NA         | NA
 | Requirement                 | --                        | NA   | NA         | NA
 |  └OrComposite               | --                        | NA   | NA         | NA
-|    └Type                    | type                      | NA   | NA         | DC.type
+|    └Type                    | type                      | NA   | NA         | NA
 |    └Name                    | name                      | NA   | NA         | NA
 |    └Minimum Version         | minimumVersion            | NA   | NA         | NA
 |    └Maximum Version         | maximumVersion            | NA   | NA         | NA
@@ -70,7 +70,7 @@ This category describes the technical requirements and characteristics of this l
 | Field                  | LOM                  | LRMI                 | Schema.org | DC
 | ---------------------- | -------------------- | -------------------- | ---------- | --
 | Interactivity Type     | interactivityType    | interactivityType    | NA         | NA
-| Learning Resource Type | learningResourceType | learningResourceType | NA         | NA
+| Learning Resource Type | learningResourceType | learningResourceType | NA         | DC.type
 | Interactivity Level    | interactivityLevel   | NA                   | NA         | NA
 | Semantic Density       | semanticDensity      | NA                   | NA         | NA
 | Intended End User Role | intendedEndUserRole  | NA-OLD               | NA         | NA
@@ -80,7 +80,7 @@ This category describes the technical requirements and characteristics of this l
 | Typical Learning Time  | typicalLearningTime  | timeRequired         | NA         | NA
 | Description            | description          | NA                   | NA         | NA
 | Language               | language             | NA                   | NA         | NA
-
+| Cognitive Process      | cognitiveProcess (ES)| NA                   | NA         | NA
 
 ## Rights
 This category describes the intellectual property rights and conditions of use for this learning object.
@@ -88,20 +88,23 @@ This category describes the intellectual property rights and conditions of use f
 | Field                            | LOM                           | LRMI         | Schema.org | DC
 | -------------------------------- | ----------------------------- | ------------ | ---------- | --
 | Cost                             | cost                          | NA           | NA         | NA
-| Copyright and Other Restrictions | copyrightAndOtherRestrictions | useRightsUrl | NA         | DC.rights
-| Description                      | description                   | NA           | NA         | NA
+| Copyright and Other Restrictions | copyrightAndOtherRestrictions | useRightsUrl | NA         | NA
+| Description                      | description                   | NA           | NA         | DC.rights
+| Access                           | access (ES)                   | NA           | NA         | NA
+|  └Access Type                    | accessType (ES)               | NA           | NA         | NA
+|  └Description                    | description (ES)              | NA           | NA         | NA
 
 ## Relation
 This category defines the relationship between this learning object and other learning objects, if any.
 
-| Field       | LOM         | LRMI          | Schema.org | DC
-| ----------- | ----------- | ------------- | ---------- | --
-| Kind        | kind        | NA           | NA         | NA
-| Resource    | NA          | isBasedOnUrl | NA         | DC.source, DC.*relation*
-| Identifier  | --          | NA           | NA         | NA
-|  └Catalog   | catalog     | NA           | NA         | NA
-|  └Entry     | entry       | NA            | NA         | NA
-| Description | description | NA            | NA         | NA
+| Field         | LOM         | LRMI         | Schema.org | DC
+| ------------- | ----------- | ------------ | ---------- | --
+| Kind          | kind        | NA           | NA         | DC.*relation*
+| Resource      | NA          | isBasedOnUrl | NA         | DC.source (Kind is is based on)
+|  └Identifier  | --          | NA           | NA         | NA
+|    └Catalog   | catalog     | NA           | NA         | NA
+|    └Entry     | entry       | NA           | NA         | NA
+|  └Description | description | NA           | NA         | NA
 
 ## Annotation
 This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.
@@ -130,26 +133,14 @@ This category describes where this learning object falls within a particular cla
 
 == lrmi ==
 
-AlignmentObject
+    AlignmentObject
+     └alignmentType
+     └educationalFramework
+     └targetDescription
+     └targetName
+     └targetUrl
 
-└alignmentType
+    EducationalAudience
+     └educationalRole
 
-└educationalFramework
-
-└targetDescription
-
-└targetName
-
-└targetUrl
-
-
-EducationalAudience
-
-└educationalRole
-
-
-
-
-
-
-OLD: intendedEndUserRole
+     OLD: intendedEndUserRole

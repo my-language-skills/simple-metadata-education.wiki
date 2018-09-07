@@ -3,7 +3,7 @@
 ## General
 This category groups the general information that describes this learning object as a whole.
 
-| LOM               | LOM              | Description   
+| Field             | LOM              | Description   
 | ----------------- | ---------------- | -----------
 | Identifier        | Identifier       | A globally unique label that identifies this learning object.
 |  └Catalog         | catalog          | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
@@ -19,7 +19,7 @@ This category groups the general information that describes this learning object
 ## Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| LOM         | LOM     | Description
+| Field       | LOM     | Description
 | ----------- | ------- | -----------
 | Version     | version | The edition of this learning object.
 | Status      | status  | The completion status or condition of this learning object.
@@ -32,14 +32,14 @@ This category describes the history and current state of this learning object an
 This category describes this metadata record itself.
 This category describes how the metadata instance can be identified, who created this metadata instance, how, when, and with what references.
 
-| LOM             | LOM            | Description
+| Field           | LOM            | Description
 | --------------- | -------------- | -----------
 | Identifier      | NA             | A globally unique label that identifies this metadata record.
 |  └Catalog       | catalog        | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
 |  └Entry         | entry          | The value of the identifier within the identification or cataloging scheme that designates or identifies this metadata record. A namespace-specific string.
 | Contribute      | NA             | Those entities (i.e., people, organizations) that have affected the state of this metadata instance during its life cycle (e.g., creation, validation).
 |  └Role          | NA             | Kind of contribution.
-|  └entity??      | ??             | The identification of and information about entities (i.e., people, organizations) contributing to this metadata instance. The entities shall be ordered as most relevant first.
+|  └entity        | entity         | The identification of and information about entities (i.e., people, organizations) contributing to this metadata instance. The entities shall be ordered as most relevant first.
 |  └Date          | date           | The date of the contribution.
 | Metadata Schema | metadataSchema | The name and version of the authoritative specification used to create this metadata instance.
 | Language        | language       | Language of this metadata instance.
@@ -47,7 +47,7 @@ This category describes how the metadata instance can be identified, who created
 ## Technical
 This category describes the technical requirements and characteristics of this learning object.
 
-| LOM                         | LOM                       | Description
+| Field                       | LOM                       | Description
 | --------------------------- | ------------------------- | -----------
 | Format                      | format                    | Technical datatype(s) of (all the components of) this learning object.
 | Size                        | size                      | The size of the digital learning object in bytes (octets).
@@ -64,7 +64,7 @@ This category describes the technical requirements and characteristics of this l
 
 ## Educational
 
-| LOM                     | LOM                  | Description
+| Field                   | LOM                  | Description
 | ----------------------- | -------------------- | -----------
 |  Interactivity Type     | interactivityType    | Predominant mode of learning supported by this learning object.
 |  Learning Resource Type | learningResourceType | Specific kind of learning object.
@@ -82,7 +82,7 @@ This category describes the technical requirements and characteristics of this l
 ## Rights
 This category describes the intellectual property rights and conditions of use for this learning object.
 
-| LOM                              | LOM                           | Description
+| Field                            | LOM                           | Description
 | -------------------------------- | ----------------------------- | -----------
 | Cost                             | cost                          | Whether use of this learning object requires payment.
 | Copyright and Other Restrictions | copyrightAndOtherRestrictions | Whether copyright or other restrictions apply to the use of this learning object.
@@ -91,19 +91,19 @@ This category describes the intellectual property rights and conditions of use f
 ## Relation
 This category defines the relationship between this learning object and other learning objects, if any.
 
-| LOM          | LOM         | Description
-| ------------ | ----------- | -----------
-| Kind         | kind        | Nature of the relationship between this learning object and the target learning object, identified by Relation.Resource.
-| Resource     | NA          | The target learning object that this relationship references.
-| Identifier   | NA          | A globally unique label that identifies the target learning object.
-|  └Catalog    | catalog     | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
-| Entry        | entry       | The value of the identifier within the identification or cataloging scheme that designates or identifies the target learning object. A namespace-specific string
-| Description  | description | Description of the target learning object.
+| Field         | LOM         | Description
+| ------------- | ----------- | -----------
+| Kind          | kind        | Nature of the relationship between this learning object and the target learning object, identified by Relation.Resource.
+| Resource      | NA          | The target learning object that this relationship references.
+|  └Identifier  | NA          | A globally unique label that identifies the target learning object.
+|    └Catalog   | catalog     | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
+|    └Entry     | entry       | The value of the identifier within the identification or cataloging scheme that designates or identifies the target learning object. A namespace-specific string
+|  └Description | description | Description of the target learning object.
 
 ## Annotation
 This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.
 
-| LOM         | LOM         | Description
+| Field       | LOM         | Description
 | ----------- | ----------- | -----------
 | Entity      | entity      | Entity (i.e., people, organizations) that created this annotation.
 | Date        | date        | Date this annotation was created.
@@ -113,7 +113,7 @@ This category provides comments on the educational use of this learning object, 
 ## Classification
 This category describes where this learning object falls within a particular classification system.
 
-| LOM         | LOM         | Description
+| Field       | LOM         | Description
 | ----------- | ----------- | -----------
 | Purpose     | purpose     | The purpose of classifying this learning object.
 | Taxon Path  | NA          | A taxonomic path in a specific classification system. Each succeeding level is a refinement in the definition of the proceeding level. There may be different paths, in the same or different classifications, which describe the same characteristic.
