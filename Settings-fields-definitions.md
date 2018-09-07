@@ -42,8 +42,8 @@ programs.
 ## Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| Field       | Definitions |  |
-| ----------- | ----------- |  |
+| Field       | Definitions | --
+| ----------- | ----------- | --
 | Version     | Version.    | --
 | Status      | The completion status or condition of this learning object. | draft, final, revised, unavailable
 | Contribute  | Those entities (i.e., people, organizations) that have contributed to the state of this learning object during its life cycle (e.g., creation, edits, publication).  | --
