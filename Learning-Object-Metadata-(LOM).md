@@ -3,7 +3,7 @@
 ## General
 This category groups the general information that describes this learning object as a whole.
 
-| Codes | Field             | LOM              | Description   
+| Codes | Field             | LOM              | Description
 | ----- | ----------------- | ---------------- | -----------
 | ----- | Identifier        | identifier       | A globally unique label that identifies this learning object.
 | ----- |  └Catalog         | catalog          | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
@@ -53,7 +53,7 @@ This category describes the technical requirements and characteristics of this l
 | ----- | Size                        | size                      | The size of the digital learning object in bytes (octets).
 | ----- | Location                    | location                  | A string that is used to access this learning object. It may be a location, or a method that resolves to a location.
 | ----- | Requirement                 | requirement               | The technical capabilities necessary for using this learning object. If there are multiple requirements, then all are required, i.e., the logical connector is AND.
-| ----- | OrCompposite                | OrCompposite              | Grouping of multiple requirements. The composite requirement is satisfied when one of the composite requirements is satisfied.
+| ----- | OrCompposite                | orCompposite              | Grouping of multiple requirements. The composite requirement is satisfied when one of the composite requirements is satisfied.
 | ----- |  └Type                      | type                      | The technology required to use this learning object, e.g., hardware, software, network.
 | ----- |  └Name                      | name                      | Name of the required technology to use this learning object.
 | ----- |  └Minimum Version           | minimumVersion            | Lowest possible version of the required technology to use this learning object
@@ -116,9 +116,9 @@ This category describes where this learning object falls within a particular cla
 | Codes | Field       | LOM         | Description
 | ----- | ----------- | ----------- | -----------
 | ----- | Purpose     | purpose     | The purpose of classifying this learning object.
-| ----- | Taxon Path  | --          | A taxonomic path in a specific classification system. Each succeeding level is a refinement in the definition of the proceeding level. There may be different paths, in the same or different classifications, which describe the same characteristic.
+| ----- | Taxon Path  | taxonpath   | A taxonomic path in a specific classification system. Each succeeding level is a refinement in the definition of the proceeding level. There may be different paths, in the same or different classifications, which describe the same characteristic.
 | ----- | └Source     | source      | The name of the classification system.
-| ----- | Taxon       | --          | A particular term within a taxonomy. A taxon is a node that has a defined label or term. A taxon may also have an alphanumeric designation or identifier for standardized reference. Either or both the label and the entry may be used to designate a particular taxon. An ordered list of taxons creates a taxonomic path, i.e., "taxonomic stairway": this is a path from a more general to a more specific entry in a classification.
+| ----- | Taxon       | taxon       | A particular term within a taxonomy. A taxon is a node that has a defined label or term. Either or both the label and the entry may be used to designate a particular taxon. An ordered list of taxons creates a taxonomic path, i.e., "taxonomic stairway": this is a path from a more general to a more specific entry in a classification.
 | ----- |  └Id        | id          | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy.
 | ----- |  └Entry     | entry       | The textual label of the taxon.
 | ----- | Description | description | Description of the learning object relative to the stated 9.1:Classification.

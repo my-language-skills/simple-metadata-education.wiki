@@ -1,30 +1,34 @@
 ## General
 This category groups the general information that describes this learning object as a whole.
 
-| Cod | Field             | LOM              | LRMI    | Schema   | DC
-| --- | ----------------- | ---------------- | ------- | -------- | --
-| G01 | Identifier        | NA               | NA      | NA       | NA
-| G02 |  └Catalog         | catalog          | --      | --       | --
-| G03 |  └Entry           | entry            | --      | --       | DC.identifier
-| G04 | Title             | title            | --      | title    | DC.title
-| G05 | Language          | language         | --      | language | DC.language
-| G06 | Description       | description      | --      | --       | DC.description
-| G07 | Keyword           | keyword          | --      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
-| G08 | Coverage          | coverage         | --      | --       | DC.coverage
-| G09 | Structure         | structure        | --      | --       | --
-| G10 | Aggregation Level | aggregationLevel | --      | --       | --
+| Cod  | Field             | LOM              | LRMI    | Schema   | DC
+| ---- | ----------------- | ---------------- | ------- | -------- | --
+| 110 | Identifier        | identifier       | NA      | NA       | NA
+| 111 |  └Catalog         | catalog          | --      | --       | --
+| 112 |  └Entry           | entry            | --      | --       | DC.identifier
+| 120 | Title             | title            | --      | title    | DC.title
+| 130 | Language          | language         | --      | language | DC.language
+| 140 | Description       | description      | --      | --       | DC.description
+| 150 | Keyword           | keyword          | --      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
+| 160 | Coverage          | coverage         | --      | --       | DC.coverage
+| 170 | Structure         | structure        | --      | --       | --
+| 180 | Aggregation Level | aggregationLevel | --      | --       | --
 
 ## Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| Cod | Field       | LOM     | LRMI    | Schema.org | DC
-| --- | ----------- | ------- | ------- | ---------- | --
-| G01 | Version     | version | --      | --         | --
-| G02 | Status      | status  | --      | --         | --
-| G03 | Contribute  | NA      | NA      | NA         | NA
-| G04 |  └Role      | role    | --      | --         | --
-| G05 |  └Entity    | entity  | --      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
-| G06 |  └Date      | date    | --      | created??  | DC.date??
+| Cod  | Field       | LOM        | LRMI    | Schema.org | DC
+| ---- | ----------- | ---------- | ------- | ---------- | --
+| 2100 | Version     | version    | --      | --         | --
+| 2200 | Status      | status     | --      | --         | --
+| 2301 | Contribute  | contribute | NA      | NA         | NA
+| 2311 |  └Role      | role       | --      | --         | --
+| 2321 |  └Entity    | entity     | --      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
+| 2331 |  └Date      | date       | --      | created??  | DC.date??
+| 2302 | Contribute  | contribute | NA      | NA         | NA
+| 2312 |  └Role      | role       | --      | --         | --
+| 2322 |  └Entity    | entity     | --      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
+| 2332 |  └Date      | date       | --      | created??  | DC.date??
 
 ## Meta-Metadata
 This category describes this metadata record itself.
@@ -32,10 +36,10 @@ This category describes how the metadata instance can be identified, who created
 
 | Cod | Field           | LOM            | LRMI | Schema.org | DC
 | --- | --------------- | -------------- | ---- | ---------- | --
-| G01 | Identifier      | NA             | NA   | NA         | NA
+| G01 | Identifier      | identifier     | NA   | NA         | NA
 | G02 |  └Catalog       | catalog        | --   | --         | --
 | G03 |  └Entry         | entry          | --   | --         | --
-| G04 | Contribute      | NA             | NA   | NA         | NA
+| G04 | Contribute      | contribute     | NA   | NA         | NA
 | G05 |  └Role          | role           | --   | --         | --
 | G06 |  └entity        | entity         | --   | --         | --
 | G07 |  └Date          | date           | --   | --         | --
@@ -50,8 +54,8 @@ This category describes the technical requirements and characteristics of this l
 | G01 | Format                      | format                    | --   | --         | DC.format
 | G02 | Size                        | size                      | --   | --         | --
 | G03 | Location                    | location                  | --   | --         | --
-| G04 | Requirement                 | NA                        | NA   | NA         | NA
-| G05 |  └OrComposite               | NA                        | NA   | NA         | NA
+| G04 | Requirement                 | requirement               | NA   | NA         | NA
+| G05 |  └OrComposite               | orComposite               | NA   | NA         | NA
 | G06 |    └Type                    | type                      | --   | --         | --
 | G07 |    └Name                    | name                      | --   | --         | --
 | G08 |    └Minimum Version         | minimumVersion            | --   | --         | --
@@ -95,8 +99,8 @@ This category defines the relationship between this learning object and other le
 | Cod | Field         | LOM         | LRMI         | Schema.org | DC
 | --- | ------------- | ----------- | ------------ | ---------- | --
 | G01 | Kind          | kind        | --           | --         | DC.*relation*
-| G02 | Resource      | NA          | isBasedOnUrl | --         | DC.source
-| G03 |  └Identifier  | --          | --           | --         | --
+| G02 | Resource      | resource    | isBasedOnUrl | --         | DC.source
+| G03 |  └Identifier  | identifier  | --           | --         | --
 | G04 |    └Catalog   | catalog     | --           | --         | --
 | G05 |    └Entry     | entry       | --           | --         | --
 | G06 |  └Description | description | --           | --         | --
@@ -117,9 +121,9 @@ This category describes where this learning object falls within a particular cla
 | Cod | Field       | LOM         | LRMI                   | Schema.org      | DC
 | --- | ----------- | ----------- | ---------------------- | --------------- | --
 | G01 | Purpose     | purpose     | --                     | --              | --
-| --- | Taxon Path  | NA          | educationalAlignment   | AlignmentObject | NA
+| --- | Taxon Path  | taxonpath   | educationalAlignment   | AlignmentObject | NA
 | G03 |  └Source    | source      | --                     | --              | --
-| G04 |  └Taxon     | NA          | NA                     | NA              | NA
+| G04 |  └Taxon     | taxon       | NA                     | NA              | NA
 | G05 |    └Id      | id          | --                     | --              | --
 | G06 |    └Entry   | entry       | --                     | --              | --
 | G07 | Description | description | --                     | --              | --
