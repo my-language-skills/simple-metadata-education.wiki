@@ -1,20 +1,15 @@
-
 ## General
 
 **Catalog** Vocabulary Recommendations
-* **URI Uniform Resource Identifier**: A character string used to identify a resource (such as a file) from anywhere on the
-Internet by type and location (URL).
-* **ISBN International Standard Book Number**: The ISBN is a ten-digit number that is used to identify books and similar
-publications.
-* **ISSN International Standard Serial Number**: The ISSN is an eight-digit number that identifies periodical publications, including
-electronic serials.
+* **URI Uniform Resource Identifier**: A character string used to identify a resource (such as a file) from anywhere on the Internet by type and location (URL).
+* **ISBN International Standard Book Number**: The ISBN is a ten-digit number that is used to identify books and similar publications.
+* **ISSN International Standard Serial Number**: The ISSN is an eight-digit number that identifies periodical publications, including electronic serials.
 
 **Structure** Vocabulary Recommendations
 * **atomic**: Any resource that is a raw media file or fragment, or corresponds with a level-1 resource as defined under Aggregation Level.
 * **collection**: Any set of resources with no established relationships or defined links between them.
 * **networked**: Any set of resources that are interrelated in a manner that is neither clearly hierarchical nor linear, or where relationships exist but are not clearly or consistently specified.
-* **hierarchical**: Any set of resources that are interrelated with a logical tree structure, or which can be
-decomposed into resources that are themselves aggregate in nature.
+* **hierarchical**: Any set of resources that are interrelated with a logical tree structure, or which can be decomposed into resources that are themselves aggregate in nature.
 * **linear**: Any set of resources that are interrelated as a single sequence.
 
 **Aggregation Level**  Vocabulary Recommendations
@@ -166,8 +161,7 @@ This category describes where this learning object falls within a particular cla
 **Purpose** Vocabulary Recommendations
 * **discipline**: "A branch of instruction or education; a department of learning or knowledge; a science or art in its educational aspect" (OED). This purpose can be used to classify a resource according to its use by disciplinary departments, faculties, or units in an organization. If this classification purpose is selected, the taxon or classification system employed should be clearly identified using 9.2.1:Source.
 Note that CanCore recommends and provides guidance for the use of a simplified version of the Dewey Decimal Classification (DDC) system as a systematic subject description solution. See below, 9.2.1:Source.
-* **idea**: "Any product of mental apprehension or activity, existing in the mind as an object of knowledge or thought; an item of knowledge or belief; a thought, conception, notion; a way of thinking" (OED). This purpose can be used to classify resources within a
-particular discipline, possibly using a taxonomic system particular to that discipline (e.g., ERIC in education, MESH in medicine). If this classification purpose is selected, the taxon or classification system employed should be clearly identified using 9.2.1:Source.
+* **idea**: "Any product of mental apprehension or activity, existing in the mind as an object of knowledge or thought; an item of knowledge or belief; a thought, conception, notion; a way of thinking" (OED). This purpose can be used to classify resources within a particular discipline, possibly using a taxonomic system particular to that discipline (e.g., ERIC in education, MESH in medicine). If this classification purpose is selected, the taxon or classification system employed should be clearly identified using 9.2.1:Source.
 Note that the classification purpose indicated by this term is associated with "subject classification" in the LOM (9:Classification = DC.Subject when 9.1:Purpose = discipline or idea, according to the DC crosswalk provided in the LOM).
 * **prerequisite**: "That which is required beforehand; a condition previously necessary" (OED).
 * **educational objective**: "The systematic instruction, schooling or training given to the young in preparation for the work of life; by extension, similar instruction or training obtained in adult age" (OED; definition for "education"). "Of or pertaining to the object or end as the cause of action” (OED; definition for "objective").
