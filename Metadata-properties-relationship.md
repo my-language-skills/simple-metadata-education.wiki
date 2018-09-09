@@ -1,11 +1,22 @@
 ## A - General
 This category groups the general information that describes this learning object as a whole.
 
-| Cod    | Field             | LOM              | LRMI    | Schema   | DC
-| ------ | ----------------- | ---------------- | ------- | -------- | --
-| A1-0   | Identifier        | identifier       | NA      | NA       | NA
-| A1.1-0 |  └Catalog         | catalog          | --      | --       | --
-| A1.2-0 |  └Entry           | entry            | --      | --       | DC.identifier
+| Cod    | Field                  | LOM              | LRMI    | Schema   | DC
+| ------ | ---------------------- | ---------------- | ------- | -------- | --
+| A1-1   | Identifier: URI        | identifier       | NA      | NA       | NA
+| A1.1-1 |  └Catalog              | catalog          | --      | --       | --
+| A1.2-1 |  └Entry                | entry            | --      | --       | DC.identifier
+| A1-2   | Identifier: ISSN       | identifier       | NA      | NA       | NA
+| A1.1-2 |  └Catalog              | catalog          | --      | --       | --
+| A1.2-2 |  └Entry                | entry            | --      | --       | DC.identifier
+| A1-3   | Identifier: ISBN       | identifier       | NA      | NA       | NA
+| A1.1-3 |  └Catalog              | catalog          | --      | --       | --
+| A1.2-3 |  └Entry                | entry            | --      | --       | DC.identifier
+| A1-4   | Identifier: eBook ISBN | identifier       | NA      | NA       | NA
+| A1.1-4 |  └Catalog              | catalog          | --      | --       | --
+| A1.2-4 |  └Entry                | entry            | --      | --       | DC.identifier
+
+URI, ISBN, ISSN.
 | A2-0   | Title             | title            | --      | title    | DC.title
 | A3-0   | Language          | language         | --      | language | DC.language
 | A4-0   | Description       | description      | --      | --       | DC.description
@@ -17,18 +28,70 @@ This category groups the general information that describes this learning object
 ## B - Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| Cod    | Field       | LOM        | LRMI    | Schema.org | DC
-| ------ | ----------- | ---------- | ------- | ---------- | --
-| B1-0   | Version     | version    | --      | --         | --
-| B2-0   | Status      | status     | --      | --         | --
-| B3-0   | Contribute  | contribute | NA      | NA         | NA
-| B3.1-0 |  └Role      | role       | --      | --         | --
-| B3.2-0 |  └Entity    | entity     | --      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
-| B3.3-0 |  └Date      | date       | --      | created??  | DC.date??
-| B3-0   | Contribute  | contribute | NA      | NA         | NA
-| B3.1-0 |  └Role      | role       | --      | --         | --
-| B3.2-0 |  └Entity    | entity     | --      | creator   ?? publisher ?? | DC.contributor, DC.creator, DC.publisher
-| B3.3-0 |  └Date      | date       | --      | created??  | DC.date??
+| Cod     | Field                         | LOM        | LRMI    | Schema.org | DC
+| ------- | ----------------------------- | ---------- | ------- | ---------- | --
+| B1-0    | Version                       | version    | --      | --         | --
+| B2-0    | Status                        | status     | --      | --         | --
+| B3-1    | Contribute: Author            | contribute | NA      | NA         | NA
+| B3.1-1  |  └Role                        | role       | --      | --         | --
+| B3.2-1  |  └Entity                      | entity     | --      | creator      | DC.creator
+| B3.3-1  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-2    | Contribute: contributor       | contribute | NA      | NA         | NA
+| B3.1-2  |  └Role                        | role       | --      | --         | --
+| B3.2-2  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-2  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-3    | Contribute: initiator         | contribute | NA      | NA         | NA
+| B3.1-3  |  └Role                        | role       | --      | --         | --
+| B3.2-3  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-3  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-4    | Contribute: terminator        | contribute | NA      | NA         | NA
+| B3.1-4  |  └Role                        | role       | --      | --         | --
+| B3.2-4  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-4  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-5    | Contribute: validator         | contribute | NA      | NA         | NA
+| B3.1-5  |  └Role                        | role       | --      | --         | --
+| B3.2-5  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-5  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-6    | Contribute: content provider  | contribute | NA      | NA         | NA
+| B3.1-6  |  └Role                        | role       | --      | --         | --
+| B3.2-6  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-6  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-7    | Contribute: script writer     | contribute | NA      | NA         | NA
+| B3.1-7  |  └Role                        | role       | --      | --         | --
+| B3.2-7  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-7  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-8    | Contribute: instructional designer | contribute | NA      | NA         | NA
+| B3.1-8  |  └Role                        | role       | --      | --         | --
+| B3.2-8  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-8  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-9    | Contribute: subject matter expert | contribute | NA      | NA         | NA
+| B3.1-9  |  └Role                        | role       | --      | --         | --
+| B3.2-9  |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-9  |  └Date                        | date       | --      | created??  | DC.date??
+| B3-10   | Contribute: technical implementer | contribute | NA      | NA         | NA
+| B3.1-10 |  └Role                        | role       | --      | --         | --
+| B3.2-10 |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-10 |  └Date                        | date       | --      | created??  | DC.date??
+| B3-11   | Contribute: technical validator | contribute | NA      | NA         | NA
+| B3.1-11 |  └Role                        | role       | --      | --         | --
+| B3.2-11 |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-11 |  └Date                        | date       | --      | created??  | DC.date??
+| B3-12   | Contribute: educational validator | contribute | NA      | NA         | NA
+| B3.1-12 |  └Role                        | role       | --      | --         | --
+| B3.2-12 |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-12 |  └Date                        | date       | --      | created??  | DC.date??
+| B3-13   | Contribute: graphical designer | contribute | NA      | NA         | NA
+| B3.1-13 |  └Role                        | role       | --      | --         | --
+| B3.2-13 |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-13 |  └Date                        | date       | --      | created??  | DC.date??
+| B3-14   | Contribute: editor            | contribute | NA      | NA         | NA
+| B3.1-14 |  └Role                        | role       | --      | --         | --
+| B3.2-14 |  └Entity                      | entity     | --      | creator      | DC.contributor
+| B3.3-14 |  └Date                        | date       | --      | created??  | DC.date??
+| B3-15   | Contribute: publisher         | contribute | NA      | NA         | NA
+| B3.1-15 |  └Role                        | role       | --      | --         | --
+| B3.2-15 |  └Entity                      | entity     | --      | publisher ?? |DC.publisher
+| B3.3-15 |  └Date                        | date       | --      | created??  | DC.date??
 
 ## C - Meta-Metadata
 This category describes this metadata record itself.
@@ -55,28 +118,53 @@ This category describes the technical requirements and characteristics of this l
 | D2-0     | Size                        | size                      | --   | --         | --
 | D3-0     | Location                    | location                  | --   | --         | --
 | D4-0     | Requirement                 | requirement               | NA   | NA         | NA
-| D4.1-0   |  └OrComposite               | orComposite               | NA   | NA         | NA
-| D4.1.1-0 |    └Type                    | type                      | --   | --         | --
-| D4.1.2-0 |    └Name                    | name                      | --   | --         | --
-| D4.1.3-0 |    └Minimum Version         | minimumVersion            | --   | --         | --
-| D4.1.4-0 |    └Maximum Version         | maximumVersion            | --   | --         | --
+| D4.1-1   |  └OrComposite               | orComposite               | NA   | NA         | NA
+| D4.1.1-1 |    └Type                    | type                      | --   | --         | --
+| D4.1.2-1 |    └Name: Edge              | name                      | --   | --         | --
+| D4.1.3-1 |    └Minimum Version         | minimumVersion            | --   | --         | --
+| D4.1.4-1 |    └Maximum Version         | maximumVersion            | --   | --         | --
+| D4.1-2   |  └OrComposite               | orComposite               | NA   | NA         | NA
+| D4.1.1-2 |    └Type                    | type                      | --   | --         | --
+| D4.1.2-2 |    └Name: Firefox           | name                      | --   | --         | --
+| D4.1.3-2 |    └Minimum Version         | minimumVersion            | --   | --         | --
+| D4.1.4-2 |    └Maximum Version         | maximumVersion            | --   | --         | --
+| D4.1-3   |  └OrComposite               | orComposite               | NA   | NA         | NA
+| D4.1.1-3 |    └Type                    | type                      | --   | --         | --
+| D4.1.2-3 |    └Name: Firefox mobile    | name                      | --   | --         | --
+| D4.1.3-3 |    └Minimum Version         | minimumVersion            | --   | --         | --
+| D4.1.4-3 |    └Maximum Version         | maximumVersion            | --   | --         | --
+| D4.1-4   |  └OrComposite               | orComposite               | NA   | NA         | NA
+| D4.1.1-4 |    └Type                    | type                      | --   | --         | --
+| D4.1.2-4 |    └Name: Chrome            | name                      | --   | --         | --
+| D4.1.3-4 |    └Minimum Version         | minimumVersion            | --   | --         | --
+| D4.1.4-4 |    └Maximum Version         | maximumVersion            | --   | --         | --
+| D4.1-5   |  └OrComposite               | orComposite               | NA   | NA         | NA
+| D4.1.1-5 |    └Type                    | type                      | --   | --         | --
+| D4.1.2-5 |    └Name: Chrome mobile     | name                      | --   | --         | --
+| D4.1.3-5 |    └Minimum Version         | minimumVersion            | --   | --         | --
+| D4.1.4-5 |    └Maximum Version         | maximumVersion            | --   | --         | --
+| D4.1-6   |  └OrComposite               | orComposite               | NA   | NA         | NA
+| D4.1.1-6 |    └Type                    | type                      | --   | --         | --
+| D4.1.2-6 |    └Name: Safari            | name                      | --   | --         | --
+| D4.1.3-6 |    └Minimum Version         | minimumVersion            | --   | --         | --
+| D4.1.4-6 |    └Maximum Version         | maximumVersion            | --   | --         | --
 | D5-0     | Installation Remarks        | installationRemarks       | --   | --         | --
 | D6-0     | Other Platform Requirements | otherPlatformRequirements | --   | --         | --
 | D7-0     | Duration                    | duration                  | --   | --         | --
 
 ## E - Educational
 
-| Cod | Field                  | LOM                  | LRMI                 | Schema.org | DC
-| --- | ---------------------- | -------------------- | -------------------- | ---------- | --
-| E1-0 | Interactivity Type     | interactivityType    | interactivityType    | --         | --
-| E2-0 | Learning Resource Type | learningResourceType | learningResourceType | --         | DC.type
-| E3-0 | Interactivity Level    | interactivityLevel   | --                   | --         | --
-| E4-0 | Semantic Density       | semanticDensity      | --                   | --         | --
-| E5-0 | Intended End User Role | intendedEndUserRole  | EducationalAudience  | --         | --
-| E6-0 | Context                | context              | educationalUse       | --         | --
-| E7-0 | Typical Age Range      | typicalAgeRange      | typicalAgeRange      | --         | --
-| E8-0 | Difficulty             | difficulty           | --                   | --         | --
-| E9-0 | Typical Learning Time  | typicalLearningTime  | timeRequired         | --         | --
+| Cod   | Field                  | LOM                  | LRMI                 | Schema.org | DC
+| ----- | ---------------------- | -------------------- | -------------------- | ---------- | --
+| E1-0  | Interactivity Type     | interactivityType    | interactivityType    | --         | --
+| E2-0  | Learning Resource Type | learningResourceType | learningResourceType | --         | DC.type
+| E3-0  | Interactivity Level    | interactivityLevel   | --                   | --         | --
+| E4-0  | Semantic Density       | semanticDensity      | --                   | --         | --
+| E5-0  | Intended End User Role | intendedEndUserRole  | EducationalAudience  | --         | --
+| E6-0  | Context                | context              | educationalUse       | --         | --
+| E7-0  | Typical Age Range      | typicalAgeRange      | typicalAgeRange      | --         | --
+| E8-0  | Difficulty             | difficulty           | --                   | --         | --
+| E9-0  | Typical Learning Time  | typicalLearningTime  | timeRequired         | --         | --
 | E10-0 | Description            | description          | --                   | --         | --
 | E11-0 | Language               | language             | --                   | --         | --
 | E12-0 | Cognitive Process      | cognitiveProcess (ES)| --                   | --         | --
@@ -96,14 +184,80 @@ This category describes the intellectual property rights and conditions of use f
 ## G - Relation
 This category defines the relationship between this learning object and other learning objects, if any.
 
-| Cod      | Field         | LOM         | LRMI         | Schema.org | DC
-| -------- | ------------- | ----------- | ------------ | ---------- | --
-| G1-0     | Kind          | kind        | --           | --         | DC.*relation*
-| G2-0     | Resource      | resource    | isBasedOnUrl | --         | DC.source
-| G2.1-0   |  └Identifier  | identifier  | --           | --         | --
-| G2.1.1-0 |    └Catalog   | catalog     | --           | --         | --
-| G2.1.2-0 |    └Entry     | entry       | --           | --         | --
-| G2.2-0   |  └Description | description | --           | --         | --
+| Cod      | Field                | LOM         | LRMI         | Schema.org | DC
+| -------- | -------------------- | ----------- | ------------ | ---------- | --
+| G1-0     | Kind: ispartof       | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: haspart        | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: isversionof    | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: hasversion     | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: isformatof     | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: hasformat      | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: references     | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: isreferencedby | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: isbasedon      | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | isBasedOnUrl | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: isbasisfor     | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: requires       | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
+| G1-0     | Kind: isrequiredby   | kind        | --           | --         | DC.*relation*
+| G2-0     | Resource             | resource    | --           | --         | DC.source
+| G2.1-0   |  └Identifier         | identifier  | --           | --         | --
+| G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
+| G2.2-0   |  └Description        | description | --           | --         | --
 
 ## H - Annotation
 This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.

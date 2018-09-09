@@ -95,7 +95,7 @@ This category defines the relationship between this learning object and other le
 
 | Source  | Field         | Definitions | --
 | ------- | ------------- | ----------- | --
-| ------- | Kind          | Nature of the relationship between this learning object and the target learning object, identified by Relation.Resource. | ispartof, haspart, isversionof, hasversion, isformatof, hasformat, references, isreferencedby, isbasedon, isbasisfor, requires, isrequiredby
+| ------- | Kind          | Nature of the relationship between this learning object and the target learning object, identified by Relation.Resource. | ispartof, haspart, isversionof, hasversion, (no) isformatof, (no) hasformat, references, isreferencedby, isbasedon, isbasisfor, requires, isrequiredby
 | ------- | Resource      | Provide a name for the identification scheme and a unique value to identify the related resource. | --
 | ------- |  └Identifier  | Provide a name for the identification scheme and a unique value to identify the related learning resource. | --
 | ------- |    └Catalog   | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme. | ??
