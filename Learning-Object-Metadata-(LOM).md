@@ -5,28 +5,28 @@ This category groups the general information that describes this learning object
 
 | Codes | Field             | LOM              | Description   
 | ----- | ----------------- | ---------------- | -----------
-| ----- | Identifier        | Identifier       | A globally unique label that identifies this learning object.
+| ----- | Identifier        | identifier       | A globally unique label that identifies this learning object.
 | ----- |  └Catalog         | catalog          | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
 | ----- |  └Entry           | entry            | The value of the identifier within the identification or cataloging scheme that designates or identifies this learning object. A namespace-specific string.
 | ----- | Title             | title            | Name given to this learning object.
 | ----- | Language          | language         | The primary human language or languages used within this learning object to communicate to the intended user.
 | ----- | Description       | description      | A textual description of the content of this learning object.
 | ----- | Keyword           | keyword          | A keyword or phrase describing the topic of this learning object.
-| ----- | Coverage          | NA               | The time, culture, geography, or region to which this learning object applies.
-| ----- | Structure         | NA               | Underlying organizational structure of this learning object.
+| ----- | Coverage          | coverage         | The time, culture, geography, or region to which this learning object applies.
+| ----- | Structure         | structure        | Underlying organizational structure of this learning object.
 | ----- | Aggregation Level | aggregationLevel | The functional granularity of this learning object.
 
 ## Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| Codes | Field       | LOM     | Description
-| ----- | ----------- | ------- | -----------
-| ----- | Version     | version | The edition of this learning object.
-| ----- | Status      | status  | The completion status or condition of this learning object.
-| ----- | Contribute  | NA      | Those entities (i.e., people, organizations) that have contributed to the state of this learning object during its life cycle (e.g., creation, edits, publication).
-| ----- |  └Role      | role    | Kind of contribution.
-| ----- |  └Entity    | entity  | The identification of and information about entities contributing to this learning object.
-| ----- |  └Date      | date    | The date of the contribution.
+| Codes | Field       | LOM        | Description
+| ----- | ----------- | ---------- | -----------
+| ----- | Version     | version    | The edition of this learning object.
+| ----- | Status      | status     | The completion status or condition of this learning object.
+| ----- | Contribute  | contribute | Those entities (i.e., people, organizations) that have contributed to the state of this learning object during its life cycle (e.g., creation, edits, publication).
+| ----- |  └Role      | role       | Kind of contribution.
+| ----- |  └Entity    | entity     | The identification of and information about entities contributing to this learning object.
+| ----- |  └Date      | date       | The date of the contribution.
 
 ## Meta-Metadata
 This category describes this metadata record itself.
@@ -34,11 +34,11 @@ This category describes how the metadata instance can be identified, who created
 
 | Codes | Field           | LOM            | Description
 | ----- | --------------- | -------------- | -----------
-| ----- | Identifier      | NA             | A globally unique label that identifies this metadata record.
+| ----- | Identifier      | identifier     | A globally unique label that identifies this metadata record.
 | ----- |  └Catalog       | catalog        | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
 | ----- |  └Entry         | entry          | The value of the identifier within the identification or cataloging scheme that designates or identifies this metadata record. A namespace-specific string.
-| ----- | Contribute      | NA             | Those entities (i.e., people, organizations) that have affected the state of this metadata instance during its life cycle (e.g., creation, validation).
-| ----- |  └Role          | NA             | Kind of contribution.
+| ----- | Contribute      | contribute     | Those entities (i.e., people, organizations) that have affected the state of this metadata instance during its life cycle (e.g., creation, validation).
+| ----- |  └Role          | role           | Kind of contribution.
 | ----- |  └entity        | entity         | The identification of and information about entities (i.e., people, organizations) contributing to this metadata instance. The entities shall be ordered as most relevant first.
 | ----- |  └Date          | date           | The date of the contribution.
 | ----- | Metadata Schema | metadataSchema | The name and version of the authoritative specification used to create this metadata instance.
@@ -52,8 +52,8 @@ This category describes the technical requirements and characteristics of this l
 | ----- | Format                      | format                    | Technical datatype(s) of (all the components of) this learning object.
 | ----- | Size                        | size                      | The size of the digital learning object in bytes (octets).
 | ----- | Location                    | location                  | A string that is used to access this learning object. It may be a location, or a method that resolves to a location.
-| ----- | Explanation                 | NA                        | The technical capabilities necessary for using this learning object. If there are multiple requirements, then all are required, i.e., the logical connector is AND.
-| ----- | OrCompposite                |                           | Grouping of multiple requirements. The composite requirement is satisfied when one of the composite requirements is satisfied.
+| ----- | Requirement                 | requirement               | The technical capabilities necessary for using this learning object. If there are multiple requirements, then all are required, i.e., the logical connector is AND.
+| ----- | OrCompposite                | OrCompposite              | Grouping of multiple requirements. The composite requirement is satisfied when one of the composite requirements is satisfied.
 | ----- |  └Type                      | type                      | The technology required to use this learning object, e.g., hardware, software, network.
 | ----- |  └Name                      | name                      | Name of the required technology to use this learning object.
 | ----- |  └Minimum Version           | minimumVersion            | Lowest possible version of the required technology to use this learning object
@@ -94,8 +94,8 @@ This category defines the relationship between this learning object and other le
 | Codes | Field         | LOM         | Description
 | ----- | ------------- | ----------- | -----------
 | ----- | Kind          | kind        | Nature of the relationship between this learning object and the target learning object, identified by Relation.Resource.
-| ----- | Resource      | NA          | The target learning object that this relationship references.
-| ----- |  └Identifier  | NA          | A globally unique label that identifies the target learning object.
+| ----- | Resource      | resource    | The target learning object that this relationship references.
+| ----- |  └Identifier  | identifier  | A globally unique label that identifies the target learning object.
 | ----- |    └Catalog   | catalog     | The name or designator of the identification or cataloging scheme for this entry. A namespace scheme.
 | ----- |    └Entry     | entry       | The value of the identifier within the identification or cataloging scheme that designates or identifies the target learning object. A namespace-specific string
 | ----- |  └Description | description | Description of the target learning object.
@@ -116,9 +116,9 @@ This category describes where this learning object falls within a particular cla
 | Codes | Field       | LOM         | Description
 | ----- | ----------- | ----------- | -----------
 | ----- | Purpose     | purpose     | The purpose of classifying this learning object.
-| ----- | Taxon Path  | NA          | A taxonomic path in a specific classification system. Each succeeding level is a refinement in the definition of the proceeding level. There may be different paths, in the same or different classifications, which describe the same characteristic.
+| ----- | Taxon Path  | --          | A taxonomic path in a specific classification system. Each succeeding level is a refinement in the definition of the proceeding level. There may be different paths, in the same or different classifications, which describe the same characteristic.
 | ----- | └Source     | source      | The name of the classification system.
-| ----- | Taxon       | NA          | A particular term within a taxonomy. A taxon is a node that has a defined label or term. A taxon may also have an alphanumeric designation or identifier for standardized reference. Either or both the label and the entry may be used to designate a particular taxon. An ordered list of taxons creates a taxonomic path, i.e., "taxonomic stairway": this is a path from a more general to a more specific entry in a classification.
+| ----- | Taxon       | --          | A particular term within a taxonomy. A taxon is a node that has a defined label or term. A taxon may also have an alphanumeric designation or identifier for standardized reference. Either or both the label and the entry may be used to designate a particular taxon. An ordered list of taxons creates a taxonomic path, i.e., "taxonomic stairway": this is a path from a more general to a more specific entry in a classification.
 | ----- |  └Id        | id          | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy.
 | ----- |  └Entry     | entry       | The textual label of the taxon.
 | ----- | Description | description | Description of the learning object relative to the stated 9.1:Classification.
