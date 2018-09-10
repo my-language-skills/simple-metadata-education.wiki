@@ -15,15 +15,13 @@ This category groups the general information that describes this learning object
 | A1-4   | Identifier: eBook ISBN | identifier       | NA      | NA       | NA
 | A1.1-4 |  └Catalog              | catalog          | --      | --       | --
 | A1.2-4 |  └Entry                | entry            | --      | --       | DC.identifier
-
-URI, ISBN, ISSN.
-| A2-0   | Title             | title            | --      | title    | DC.title
-| A3-0   | Language          | language         | --      | language | DC.language
-| A4-0   | Description       | description      | --      | --       | DC.description
-| A5-0   | Keyword           | keyword          | --      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
-| A6-0   | Coverage          | coverage         | --      | --       | DC.coverage
-| A7-0   | Structure         | structure        | --      | --       | --
-| A8-0   | Aggregation Level | aggregationLevel | --      | --       | --
+| A2-0   | Title                  | title            | --      | title    | DC.title
+| A3-0   | Language               | language         | --      | language | DC.language
+| A4-0   | Description            | description      | --      | --       | DC.description
+| A5-0   | Keyword                | keyword          | --      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
+| A6-0   | Coverage               | coverage         | --      | --       | DC.coverage
+| A7-0   | Structure              | structure        | --      | --       | --
+| A8-0   | Aggregation Level      | aggregationLevel | --      | --       | --
 
 ## B - Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
