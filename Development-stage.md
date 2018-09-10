@@ -1,1 +1,1 @@
-123
+in root blog we don't create settings page and no management is possbile there
