@@ -1,111 +1,131 @@
 ## A - General
 This category groups the general information that describes this learning object as a whole.
 
-| Cod    | Field                  | LOM              | LRMI    | Schema   | DC
-| ------ | ---------------------- | ---------------- | ------- | -------- | --
-| A1-1   | Identifier: URI        | identifier       | NA      | NA       | NA
-| A1.1-1 |  └Catalog              | catalog          | --      | --       | --
-| A1.2-1 |  └Entry                | entry            | --      | --       | DC.identifier
-| A1-2   | Identifier: ISSN       | identifier       | NA      | NA       | NA
-| A1.1-2 |  └Catalog              | catalog          | --      | --       | --
-| A1.2-2 |  └Entry                | entry            | --      | --       | DC.identifier
-| A1-3   | Identifier: ISBN       | identifier       | NA      | NA       | NA
-| A1.1-3 |  └Catalog              | catalog          | --      | --       | --
-| A1.2-3 |  └Entry                | entry            | --      | --       | DC.identifier
-| A1-4   | Identifier: eBook ISBN | identifier       | NA      | NA       | NA
-| A1.1-4 |  └Catalog              | catalog          | --      | --       | --
-| A1.2-4 |  └Entry                | entry            | --      | --       | DC.identifier
-| A2-0   | Title                  | title            | --      | title    | DC.title
-| A3-0   | Language               | language         | --      | language | DC.language
-| A4-0   | Description            | description      | --      | --       | DC.description
-| A5-0   | Keyword                | keyword          | --      | topic??  | DC.subject (ARTICLESECTION SCHEMA)
-| A6-0   | Coverage               | coverage         | --      | --       | DC.coverage
-| A7-0   | Structure              | structure        | --      | --       | --
-| A8-0   | Aggregation Level      | aggregationLevel | --      | --       | --
+| Cod    | Field                  | LOM              | LRMI    | Schema               | DC
+| ------ | ---------------------- | ---------------- | ------- | -------------------- | --
+| A1-1   | Identifier: URI        | identifier       | NA      | NA                   | NA
+| A1.1-1 |  └Catalog              | catalog          | --      | --                   | --
+| A1.2-1 |  └Entry                | entry            | --      | --                   | DC.identifier
+| A1-2   | Identifier: ISSN       | identifier       | NA      | issn (1)             | NA
+| A1.1-2 |  └Catalog              | catalog          | --      | --                   | --
+| A1.2-2 |  └Entry                | entry            | --      | --                   | DC.identifier
+| A1-3   | Identifier: ISBN       | identifier       | NA      | isbn (2)             | NA
+| A1.1-3 |  └Catalog              | catalog          | --      | --                   | --
+| A1.2-3 |  └Entry                | entry            | --      | --                   | DC.identifier
+| A1-4   | Identifier: eBook ISBN | identifier       | NA      | isbn (2)             | NA
+| A1.1-4 |  └Catalog              | catalog          | --      | --                   | --
+| A1.2-4 |  └Entry                | entry            | --      | --                   | DC.identifier
+| A2-0   | Title                  | title            | --      | Headline             | DC.title
+| A3-0   | Language               | language         | --      | inLanguage           | DC.language
+| A4-0   | Description            | description      | --      | description          | DC.description
+| A5-0   | Keyword                | keyword          | --      | keywords             | DC.subject (ARTICLESECTION SCHEMA)
+| A6.1   | Coverage: place        | coverage         | --      | spatialCoverage      | DC.coverage
+| A6.2   | Coverage: time         | coverage         | --      | temporalCoverage     | DC.coverage
+| A7-0   | Structure              | structure        | --      | --                   | --
+| A8-0   | Aggregation Level      | aggregationLevel | --      | --                   | --
+| AX     | Family Friendly        | --               | --      | isFamilyFriendly     | --
+| A      | Position               | --               | --      | position             | --
+| A      | Publishing Principles  | --               | --      | publishingPrinciples | --
+| A      | Content                | --               | --      | text/articleBody*    | --
+| A      | Image                  | --               | --      | image                | --
+| AX-0   | Secondary Title        | --               | --      | alternativeHeadline  | --
+| AX     | Word Count             | --               | --      | WordCount (5)        | --
+
+* 1 WebSite; Blog
+* 2 book
+* 3 - numberOfPages - book
+* 4 articleBody - article
+* 5 Article
 
 ## B - Life Cycle
 This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
 
-| Cod     | Field                         | LOM        | LRMI    | Schema.org | DC
-| ------- | ----------------------------- | ---------- | ------- | ---------- | --
-| B1-0    | Version                       | version    | --      | --         | --
-| B2-0    | Status                        | status     | --      | --         | --
-| B3-1    | Contribute: Author            | contribute | NA      | NA         | NA
-| B3.1-1  |  └Role                        | role       | --      | --         | --
-| B3.2-1  |  └Entity                      | entity     | --      | creator      | DC.creator
-| B3.3-1  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-2    | Contribute: contributor       | contribute | NA      | NA         | NA
-| B3.1-2  |  └Role                        | role       | --      | --         | --
-| B3.2-2  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-2  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-3    | Contribute: initiator         | contribute | NA      | NA         | NA
-| B3.1-3  |  └Role                        | role       | --      | --         | --
-| B3.2-3  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-3  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-4    | Contribute: terminator        | contribute | NA      | NA         | NA
-| B3.1-4  |  └Role                        | role       | --      | --         | --
-| B3.2-4  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-4  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-5    | Contribute: validator         | contribute | NA      | NA         | NA
-| B3.1-5  |  └Role                        | role       | --      | --         | --
-| B3.2-5  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-5  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-6    | Contribute: content provider  | contribute | NA      | NA         | NA
-| B3.1-6  |  └Role                        | role       | --      | --         | --
-| B3.2-6  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-6  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-7    | Contribute: script writer     | contribute | NA      | NA         | NA
-| B3.1-7  |  └Role                        | role       | --      | --         | --
-| B3.2-7  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-7  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-8    | Contribute: instructional designer | contribute | NA      | NA         | NA
-| B3.1-8  |  └Role                        | role       | --      | --         | --
-| B3.2-8  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-8  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-9    | Contribute: subject matter expert | contribute | NA      | NA         | NA
-| B3.1-9  |  └Role                        | role       | --      | --         | --
-| B3.2-9  |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-9  |  └Date                        | date       | --      | created??  | DC.date??
-| B3-10   | Contribute: technical implementer | contribute | NA      | NA         | NA
-| B3.1-10 |  └Role                        | role       | --      | --         | --
-| B3.2-10 |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-10 |  └Date                        | date       | --      | created??  | DC.date??
-| B3-11   | Contribute: technical validator | contribute | NA      | NA         | NA
-| B3.1-11 |  └Role                        | role       | --      | --         | --
-| B3.2-11 |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-11 |  └Date                        | date       | --      | created??  | DC.date??
-| B3-12   | Contribute: educational validator | contribute | NA      | NA         | NA
-| B3.1-12 |  └Role                        | role       | --      | --         | --
-| B3.2-12 |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-12 |  └Date                        | date       | --      | created??  | DC.date??
-| B3-13   | Contribute: graphical designer | contribute | NA      | NA         | NA
-| B3.1-13 |  └Role                        | role       | --      | --         | --
-| B3.2-13 |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-13 |  └Date                        | date       | --      | created??  | DC.date??
-| B3-14   | Contribute: editor            | contribute | NA      | NA         | NA
-| B3.1-14 |  └Role                        | role       | --      | --         | --
-| B3.2-14 |  └Entity                      | entity     | --      | creator      | DC.contributor
-| B3.3-14 |  └Date                        | date       | --      | created??  | DC.date??
-| B3-15   | Contribute: publisher         | contribute | NA      | NA         | NA
-| B3.1-15 |  └Role                        | role       | --      | --         | --
-| B3.2-15 |  └Entity                      | entity     | --      | publisher ?? |DC.publisher
-| B3.3-15 |  └Date                        | date       | --      | created??  | DC.date??
+| Cod     | Field                         | LOM        | LRMI    | Schema.org         | DC
+| ------- | ----------------------------- | ---------- | ------- | ------------------ | --
+| B1-0    | Version                       | version    | --      | bookEdition (1)    | --
+| B2-0    | Status                        | status     | --      | --                 | --
+| B3-1    | Contribute: Author            | contribute | NA      | NA                 | NA
+| B3.1-1  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-1  |  └Entity                      | entity     | --      | author             | DC.creator
+| B3.3-1  |  └Date                        | date       | --      | --                 | DC.date??
+| B3-2    | Contribute: contributor       | contribute | NA      | NA                 | NA
+| B3.1-2  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-2  |  └Entity                      | entity     | --      | contributor        | DC.contributor
+| B3.3-2  |  └Date                        | date       | --      | --                 | DC.date??
+| B3-3    | Contribute: initiator         | contribute | NA      | NA                 | NA
+| B3.1-3  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-3  |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-3  |  └Date                        | date       | --      | created??          | DC.date??
+| B3-4    | Contribute: terminator        | contribute | NA      | NA                 | NA
+| B3.1-4  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-4  |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-4  |  └Date                        | date       | --      | created??          | DC.date??
+| B3-5    | Contribute: validator         | contribute | NA      | NA                 | NA
+| B3.1-5  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-5  |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-5  |  └Date                        | date       | --      | created??          | DC.date??
+| B3-6    | Contribute: content provider  | contribute | NA      | NA                 | NA
+| B3.1-6  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-6  |  └Entity                      | entity     | --      | provider           | DC.contributor
+| B3.3-6  |  └Date                        | date       | --      | --                 | DC.date??
+| B3-7    | Contribute: script writer     | contribute | NA      | NA                 | NA
+| B3.1-7  |  └Role                        | role       | NA      | NA                 | --
+| B3.2-7  |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-7  |  └Date                        | date       | --      | created??          | DC.date??
+| B3-8    | Contribute: instructional designer | contribute | NA      | NA            | NA
+| B3.1-8  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-8  |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-8  |  └Date                        | date       | --      | created??          | DC.date??
+| B3-9    | Contribute: subject matter expert | contribute | NA      | NA             | NA
+| B3.1-9  |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-9  |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-9  |  └Date                        | date       | --      | created??          | DC.date??
+| B3-10   | Contribute: technical implementer | contribute | NA      | NA             | NA
+| B3.1-10 |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-10 |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-10 |  └Date                        | date       | --      | created??          | DC.date??
+| B3-11   | Contribute: technical validator | contribute | NA      | NA               | NA
+| B3.1-11 |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-11 |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-11 |  └Date                        | date       | --      | created??          | DC.date??
+| B3-12   | Contribute: educational validator | contribute | NA      | NA             | NA
+| B3.1-12 |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-12 |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-12 |  └Date                        | date       | --      | created??          | DC.date??
+| B3-13   | Contribute: graphical designer | contribute | NA      | illustrator       | NA
+| B3.1-13 |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-13 |  └Entity                      | entity     | --      | creator              | DC.contributor
+| B3.3-13 |  └Date                        | date       | --      | created??          | DC.date??
+| B3-14   | Contribute: editor            | contribute | NA      | NA                 | NA
+| B3.1-14 |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-14 |  └Entity                      | entity     | --      | editor             | DC.contributor
+| B3.3-14 |  └Date                        | date       | --      | --                 | DC.date??
+| B3-15   | Contribute: publisher         | contribute | NA      | NA                 | NA
+| B3.1-15 |  └Role                        | role       | NA      | NA                 | NA
+| B3.2-15 |  └Entity                      | entity     | --      | publisher          |DC.publisher
+| B3.3-15 |  └Date                        | date       | --      | --                 | DC.date??
+| BX      | Organization                  |            | --      | sourceOrganization | --
+| BX      | Creation date                 | --         | --      | dateCreated        | --
+| BX      | Modification date             | --         | --      | dateModified       | --
+| BX      | Published date                | --         | --      | datePublished      | --
+
+* 1 book
 
 ## C - Meta-Metadata
 This category describes this metadata record itself.
 This category describes how the metadata instance can be identified, who created this metadata instance, how, when, and with what references.
 
-| Cod    | Field           | LOM            | LRMI | Schema.org | DC
-| ------ | --------------- | -------------- | ---- | ---------- | --
-| C1-0   | Identifier      | identifier     | NA   | NA         | NA
-| C1.1-0 |  └Catalog       | catalog        | --   | --         | --
-| C1.2-0 |  └Entry         | entry          | --   | --         | --
-| C2-0   | Contribute      | contribute     | NA   | NA         | NA
-| C2.1-0 |  └Role          | role           | --   | --         | --
-| C2.2-0 |  └entity        | entity         | --   | --         | --
-| C2.3-0 |  └Date          | date           | --   | --         | --
-| C3-0   | Metadata Schema | metadataSchema | --   | --         | --
-| C4-0   | Language        | language       | --   | --         | --
+| Cod    | Field           | LOM            | LRMI | Schema.org      | DC
+| ------ | --------------- | -------------- | ---- | --------------- | --
+| C1-0   | Identifier      | identifier     | NA   | NA              | NA
+| C1.1-0 |  └Catalog       | catalog        | --   | --              | --
+| C1.2-0 |  └Entry         | entry          | --   | --              | --
+| C2-0   | Contribute      | contribute     | NA   | NA              | NA
+| C2.1-0 |  └Role          | role           | --   | --              | --
+| C2.2-0 |  └entity        | entity         | --   | sdPublisher     | --
+| C2.3-0 |  └Date          | date           | --   | sdDatePublished | --
+| C3-0   | Metadata Schema | metadataSchema | --   | schemaVersion   | --
+| C4-0   | Language        | language       | --   | --              | --
 
 ## D - Technical
 This category describes the technical requirements and characteristics of this learning object.
@@ -150,6 +170,8 @@ This category describes the technical requirements and characteristics of this l
 | D6-0     | Other Platform Requirements | otherPlatformRequirements | --   | --         | --
 | D7-0     | Duration                    | duration                  | --   | --         | --
 
+* Book: bookFormat #
+
 ## E - Educational
 
 | Cod   | Field                  | LOM                  | LRMI                 | Schema.org | DC
@@ -163,21 +185,28 @@ This category describes the technical requirements and characteristics of this l
 | E7-0  | Typical Age Range      | typicalAgeRange      | typicalAgeRange      | --         | --
 | E8-0  | Difficulty             | difficulty           | --                   | --         | --
 | E9-0  | Typical Learning Time  | typicalLearningTime  | timeRequired         | --         | --
-| E10-0 | Description            | description          | --                   | --         | --
+| E10-0 | Description            | description          | backstory (1)        | --         | --
 | E11-0 | Language               | language             | --                   | --         | --
 | E12-0 | Cognitive Process      | cognitiveProcess (ES)| --                   | --         | --
+
+* 1 Article
 
 ## F - Rights
 This category describes the intellectual property rights and conditions of use for this learning object.
 
-| Cod    | Field                            | LOM                           | LRMI         | Schema.org | DC
-| ------ | -------------------------------- | ----------------------------- | ------------ | ---------- | --
-| F1-0   | Cost                             | cost                          | --           | --         | --
-| F2-0   | Copyright and Other Restrictions | copyrightAndOtherRestrictions | --           | --         | --
-| F3-0   | Description                      | description                   | useRightsUrl | --         | DC.rights
-| F4-0   | Access                           | access (ES)                   | NA           | NA         | NA
-| F4.1-0 |  └Access Type                    | accessType (ES)               | --           | --         | --
-| F4.2-0 |  └Description                    | description (ES)              | --           | --         | --
+| Cod    | Field                            | LOM                           | LRMI         | Schema.org          | DC
+| ------ | -------------------------------- | ----------------------------- | ------------ | ------------------- | --
+| F1-0   | Cost                             | cost                          | --           | isAccessibleForFree | --
+| F2-0   | Copyright and Other Restrictions | copyrightAndOtherRestrictions | --           | --                  | --
+| F3-0   | Description                      | description                   | useRightsUrl | license             | DC.rights
+| F4-0   | Access                           | access (ES)                   | NA           | NA                  | NA
+| F4.1-0 |  └Access Type                    | accessType (ES)               | --           | --                  | --
+| F4.2-0 |  └Description                    | description (ES)              | --           | --                  | --
+| FX     | Copyright Holder                 | --                            | --           | copyrightHolder     | --
+| FX     | Copyright Year                   | --                            | --           | copyrightYear       | --
+| FX     | --                               | --                            | --           |  
+
+
 
 ## G - Relation
 This category defines the relationship between this learning object and other learning objects, if any.
@@ -254,8 +283,13 @@ This category defines the relationship between this learning object and other le
 | G2-0     | Resource             | resource    | --           | --         | DC.source
 | G2.1-0   |  └Identifier         | identifier  | --           | --         | --
 | G2.1.1-0 |    └Catalog          | catalog     | --           | --         | --
-| G2.1.2-0 |    └Entry            | entry       | --           | --         | --
-| G2.2-0   |  └Description        | description | --           | --         | --
+| G2.1.2-0 |    └Entry            | entry       | --           | --                | --
+| G2.2-0   |  └Description        | description | --           | --                | --
+| GX       | Translated from      |             | --           | translationOfWork | --
+| GX       | Translations         |             | --           | workTranslation   | --
+| GX       | Blog Posts           | --          | --           | blogPost (1)      | --
+
+* 1 Blog
 
 ## H - Annotation
 This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.
