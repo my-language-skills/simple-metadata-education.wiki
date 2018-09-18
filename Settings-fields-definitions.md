@@ -213,7 +213,6 @@ This category describes where this learning object falls within a particular cla
 | ------- |    └Entry   | The textual label of the taxon. | --
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
 | ------- | Purpose     | The purpose of classifying this learning object. | `prerequisite`
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
 | ------- |  └Source    | The name of the classification system. | --
@@ -222,7 +221,6 @@ This category describes where this learning object falls within a particular cla
 | ------- |    └Entry   | The textual label of the taxon. | --
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
 | ------- | Purpose     | The purpose of classifying this learning object. | `educational objective`
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
 | ------- |  └Source    | The name of the classification system. | --
@@ -231,7 +229,6 @@ This category describes where this learning object falls within a particular cla
 | ------- |    └Entry   | The textual label of the taxon. | --
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
 | ------- | Purpose     | The purpose of classifying this learning object. | `accessibility restrictions`
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
 | ------- |  └Source    | The name of the classification system. | --
@@ -240,7 +237,6 @@ This category describes where this learning object falls within a particular cla
 | ------- |    └Entry   | The textual label of the taxon. | --
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
 | ------- | Purpose     | The purpose of classifying this learning object. | `educational level`
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
 | ------- |  └Source    | The name of the classification system. | --
@@ -249,7 +245,6 @@ This category describes where this learning object falls within a particular cla
 | ------- |    └Entry   | The textual label of the taxon. | --
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
 | ------- | Purpose     | The purpose of classifying this learning object. | `skill level`
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
 | ------- |  └Source    | The name of the classification system. | --
@@ -258,7 +253,6 @@ This category describes where this learning object falls within a particular cla
 | ------- |    └Entry   | The textual label of the taxon. | --
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
 | ------- | Purpose     | The purpose of classifying this learning object. | `competency`
 | ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
 | ------- |  └Source    | The name of the classification system. | --
