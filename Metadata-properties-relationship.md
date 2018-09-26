@@ -185,11 +185,9 @@ This category describes the technical requirements and characteristics of this l
 | E7-0  | Typical Age Range      | typicalAgeRange      | typicalAgeRange      | --         | --
 | E8-0  | Difficulty             | difficulty           | --                   | --         | --
 | E9-0  | Typical Learning Time  | typicalLearningTime  | timeRequired         | --         | --
-| E10-0 | Description            | description          | backstory (1)        | --         | --
+| E10-0 | Description            | description          | --                   | -- description | --
 | E11-0 | Language               | language             | --                   | --         | --
 | E12-0 | Cognitive Process      | cognitiveProcess (ES)| --                   | --         | --
-
-* 1 Article
 
 ## F - Rights
 This category describes the intellectual property rights and conditions of use for this learning object.
@@ -298,8 +296,9 @@ This category provides comments on the educational use of this learning object, 
 | ---- | ----------- | ----------- | ---- | ---------- | --
 | H1-0 | Entity      | entity      | --   | --         | --
 | H2-0 | Date        | date        | --   | --         | --
-| H3-0 | Description | description | --   | --         | --
+| H3-0 | Description | description | --   | backstory (1) | --
 
+* Article
 
 ## I - Classification
 This category describes where this learning object falls within a particular classification system.
